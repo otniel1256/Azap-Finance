@@ -95,9 +95,9 @@ elif menu == "Valeur future":
 
     duree = st.number_input(
         "Nombre d'années",
-        min_value=1,
+        min_value=0,
         max_value=100,
-        value=0
+        value=0.0
     )
 
     if st.button("Calculer"):
@@ -155,7 +155,7 @@ elif menu == "Valeur actuelle":
 
     duree = st.number_input(
         "Nombre d'années",
-        min_value=1,
+        min_value=0,
         value=0
     )
 
@@ -195,7 +195,7 @@ elif menu == "VAN et TRI":
 
     duree = st.number_input(
         "Durée du projet",
-        min_value=1,
+        min_value=0,
         max_value=30,
         value=0
     )
@@ -271,7 +271,7 @@ elif menu == "Prêt hypothécaire":
 
     prix = st.number_input(
         "Prix de la propriété ($)",
-        min_value=1.0,
+        min_value=0.0,
         value=0.0
     )
 
