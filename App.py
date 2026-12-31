@@ -95,9 +95,9 @@ elif menu == "Valeur future":
 
     duree = st.number_input(
         "Nombre d'années",
-        min_value=0,
+        min_value=1,
         max_value=100,
-        value=0.0
+        value=1
     )
 
     if st.button("Calculer"):
@@ -292,7 +292,7 @@ elif menu == "Prêt hypothécaire":
         "Amortissement en années",
         min_value=1,
         max_value=40,
-        value=0
+        value=1
     )
 
     if st.button("Calculer le prêt"):
