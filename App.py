@@ -84,20 +84,20 @@ elif menu == "Valeur future":
     capital = st.number_input(
         "Capital initial ($)",
         min_value=0.0,
-        value=10000.0
+        value=0.0
     )
 
     taux = st.number_input(
         "Taux annuel (%)",
         min_value=0.0,
-        value=5.0
+        value=0.0
     ) / 100
 
     duree = st.number_input(
         "Nombre d'années",
         min_value=1,
         max_value=100,
-        value=10
+        value=0
     )
 
     if st.button("Calculer"):
@@ -144,19 +144,19 @@ elif menu == "Valeur actuelle":
     capital = st.number_input(
         "Capital futur ($)",
         min_value=0.0,
-        value=20000.0
+        value=0.0
     )
 
     taux = st.number_input(
         "Taux d'actualisation (%)",
         min_value=0.0,
-        value=5.0
+        value=0.0
     ) / 100
 
     duree = st.number_input(
         "Nombre d'années",
         min_value=1,
-        value=10
+        value=0
     )
 
     if st.button("Calculer"):
@@ -184,20 +184,20 @@ elif menu == "VAN et TRI":
     investissement = st.number_input(
         "Investissement initial ($)",
         min_value=0.0,
-        value=100000.0
+        value=0.0
     )
 
     taux = st.number_input(
         "Taux de rendement exigé (%)",
         min_value=0.0,
-        value=10.0
+        value=0.0
     ) / 100
 
     duree = st.number_input(
         "Durée du projet",
         min_value=1,
         max_value=30,
-        value=5
+        value=0
     )
 
     flux = [-investissement]
@@ -206,7 +206,7 @@ elif menu == "VAN et TRI":
 
         montant = st.number_input(
             f"Flux monétaire - Année {i} ($)",
-            value=30000.0
+            value=0.0
         )
 
         flux.append(montant)
@@ -272,7 +272,7 @@ elif menu == "Prêt hypothécaire":
     prix = st.number_input(
         "Prix de la propriété ($)",
         min_value=1.0,
-        value=500000.0
+        value=0.0
     )
 
     mise = st.number_input(
@@ -285,14 +285,14 @@ elif menu == "Prêt hypothécaire":
     taux = st.number_input(
         "Taux nominal annuel (%)",
         min_value=0.0,
-        value=5.0
+        value=0.0
     ) / 100
 
     duree = st.number_input(
         "Amortissement en années",
         min_value=1,
         max_value=40,
-        value=25
+        value=0
     )
 
     if st.button("Calculer le prêt"):
